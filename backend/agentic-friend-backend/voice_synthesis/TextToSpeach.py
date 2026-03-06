@@ -2,6 +2,10 @@
 from google.oauth2 import service_account
 from google.cloud import texttospeech as tts
 import os 
+from dotenv import load_dotenv
+
+# Load the enviroment file 
+load_dotenv()
 
 # fetch the key path from json
 api_key = os.getenv("GOOGLE_CLOUD_SERVICE_KEY")
@@ -9,8 +13,15 @@ api_key = os.getenv("GOOGLE_CLOUD_SERVICE_KEY")
 print(api_key)
 print("------")
 
+if api_key is None:
+    raise KeyError
+
 # Create the credentials object from the JSON file path
 credentials = service_account.Credentials.from_service_account_file(api_key)
+
+print("--------")
+print(credentials)
+print("---------")
 
 # Initialize the TTS client
 tts_client = tts.TextToSpeechClient(
