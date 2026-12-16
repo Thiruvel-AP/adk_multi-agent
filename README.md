@@ -1,6 +1,6 @@
 # AgenticFriend: Real-Time Voice Multi-Agent AI System
 
-A **production-grade voice AI system** built on **Google ADK** with a 5-agent hierarchy powered by **Gemini 2.5 Flash Lite**, a custom VAD-driven STT pipeline using **faster-whisper**, and a chunked TTS pipeline using **facebook/mms-tts-eng** on CUDA  all connected over a **full-duplex WebSocket** with barge-in support.
+A **proof-of-concept voice AI system** built on **Google ADK** with a 5-agent hierarchy powered by **Gemini 2.5 Flash Lite**, a custom VAD-driven STT pipeline using **faster-whisper**, and a chunked TTS pipeline using **facebook/mms-tts-eng** on CUDA  all connected over a **full-duplex WebSocket** with barge-in support.
 
 Three async lanes run concurrently for every voice session: raw PCM audio in → Whisper transcription → ADK agent graph → TTS synthesis → WAV bytes out.
 
@@ -256,8 +256,8 @@ adk_multi-agent/
 ### Configure
 
 ```bash
-cp backend/agentic-friend-backend/config/config-template.txt \
-   backend/agentic-friend-backend/config/.env
+# The .env file is already there with placeholder values. Stop Git tracking your copy first:
+git update-index --skip-worktree backend/agentic-friend-backend/config/.env
 
 # Edit .env:
 # GEMINI_API_KEY = "your-google-api-key"
