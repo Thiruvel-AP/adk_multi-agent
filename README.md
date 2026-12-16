@@ -318,7 +318,7 @@ npm install && npm start
 
 **Thiruvel Andagurunathan Pandian**  MSc Data Science, University of Bristol  
 Designing real-time agentic AI systems that span LLM orchestration, voice interfaces, and production deployment.  
-📍 Bristol, UK · **Eligible for Skilled Worker Visa sponsorship** · Open to UK roles
+Bristol, UK · Open to data science and AI roles across the UK
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Thiruvel-AP)
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/Thiruvel-AP)
